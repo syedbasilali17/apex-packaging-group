@@ -1,0 +1,6 @@
+{
+  "name": "Combine Packages",
+  "description": "Combine Packages is a professional flexible packaging manufacturer delivering high-quality packaging solutions designed for performance, reliability and evolving industry needs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
